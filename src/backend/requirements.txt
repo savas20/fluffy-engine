@@ -108,7 +108,7 @@ importlib-metadata==8.6.1
     # via opentelemetry-api
 isodate==0.7.2
     # via msrest
-jiter==0.10.0
+jiter==0.16.0
     # via openai
 jsonschema==4.24.0
     # via mcp
